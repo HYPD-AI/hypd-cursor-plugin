@@ -1,0 +1,18 @@
+{
+  "name": "hypd-ai",
+  "owner": {
+    "name": "HYPD AI",
+    "email": "contact@hypd.ai"
+  },
+  "metadata": {
+    "description": "HYPD plugins for Cursor: paid advertising and analytics.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hypd-ai-ads",
+      "source": "./",
+      "description": "Google Ads, Meta Ads, GA4 and Merchant Center analysis in plain language."
+    }
+  ]
+}
