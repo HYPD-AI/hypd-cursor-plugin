@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "hypd": {
-      "url": "https://mcp.hypd.ai/mcp"
+      "url": "https://mcp.hypd.ai/mcp/latest"
     }
   }
 }

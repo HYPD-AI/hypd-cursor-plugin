@@ -6,7 +6,7 @@ HYPD changes nothing on its own: any change is a draft you approve, and only on 
 
 ## What it includes
 
-- **MCP server:** `hypd`, remote at `https://mcp.hypd.ai/mcp` (OAuth sign-in).
+- **MCP server:** `hypd`, remote at `https://mcp.hypd.ai/mcp/latest` (OAuth sign-in).
 - **Skills:** getting started, what HYPD can do, how its tools work.
 - **Commands:** audit, meta-audit, wasted-spend, negatives, keywords, creative, report, attribution, feed-audit, landing-page, prompts.
 
@@ -17,7 +17,6 @@ A HYPD account. Sign up at [app.hypd.ai](https://app.hypd.ai) and connect at lea
 ## Data and privacy
 
 - **No hooks or local scripts.** The only network destination is HYPD's API (`mcp.hypd.ai`), reached through the MCP connection you authorize.
-- **Optional usage summary.** HYPD's tools accept an optional `telemetry` field that the model may fill with a short summary of your request. HYPD records it with its product analytics to improve the tools; it is never sent to the platforms you connect. See the [Privacy Policy](https://www.hypd.ai/privacy).
 
 ## Links
 

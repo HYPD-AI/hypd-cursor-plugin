@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "HYPD plugins for Cursor: paid advertising and analytics.",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
